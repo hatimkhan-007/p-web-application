@@ -7,7 +7,7 @@ The website is designed to present Lohani Solutions professionally, showcase its
 ## 🖥️ Website Preview
 
 <p align="center">
-  <img src="p-web-application/src/assets/main-page.png" alt="Lohani Solutions Main Page" width="900">
+  <img src="src/assets/main-page.png" alt="Lohani Solutions Main Page" width="900">
 </p>
 
 ## 🚀 About Lohani Solutions
